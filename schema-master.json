@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "layer-1",
+      "type": "folderNode",
+      "position": { "x": 0, "y": 0 },
+      "data": { "label": "Cartella Logica (Layer)", "isExpanded": true }
+    },
+    {
+      "id": "set-1",
+      "type": "setNode",
+      "position": { "x": 0, "y": 0 },
+      "parentNode": "layer-1",
+      "extent": "parent",
+      "data": { "label": "Insieme di Funzioni" }
+    },
+    {
+      "id": "info-1",
+      "type": "infoNode",
+      "position": { "x": 0, "y": 0 },
+      "parentNode": "set-1",
+      "extent": "parent",
+      "data": { 
+        "label": "Nome del File o Funzione", 
+        "content": "Spiegazione logica lunga. Espandi la tendina per leggere per non occupare spazio.",
+        "comment": "Attributo pop-up: Rivedere questo codice."
+      }
+    },
+    {
+      "id": "info-2",
+      "type": "infoNode",
+      "position": { "x": 0, "y": 0 },
+      "data": { "label": "Altra Funzione Esterna", "content": "Testo espandibile...", "comment": null }
+    }
+  ],
+  "edges": [
+    { "id": "e1", "source": "info-1", "target": "info-2", "animated": true }
+  ]
+}
